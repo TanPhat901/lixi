@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lì Xì Tết - Chúc Mừng Năm Mới</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Crimson+Text:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --red-primary: #8B0000;
+            --gold: #D4AF37;
+            --gold-light: #F0E68C;
+            --cream: #F5F5DC;
+            --beige: #F8F4E6;
+        }
+
+        body {
+            font-family: 'Crimson Text', serif;
+            background: linear-gradient(to bottom, #F8F4E6 0%, #F5E6D3 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Background decorations */
+        .background-layer {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .peach-branch {
+            position: absolute;
+            opacity: 0.8;
+        }
+
+        .peach-branch.top-left {
+            top: 0;
+            left: 0;
+            width: 350px;
+            height: 200px;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 200"><defs><radialGradient id="peach1"><stop offset="0%25" stop-color="%23FFB6C1"/><stop offset="100%25" stop-color="%23FF69B4"/></radialGradient></defs><path d="M0,50 Q80,30 150,60 Q200,80 250,50" stroke="%238B4513" stroke-width="8" fill="none" stroke-linecap="round"/><circle cx="30" cy="45" r="12" fill="url(%23peach1)" opacity="0.9"/><circle cx="25" cy="50" r="10" fill="%23FFE4E1" opacity="0.7"/><circle cx="70" cy="35" r="14" fill="url(%23peach1)" opacity="0.9"/><circle cx="68" cy="40" r="11" fill="%23FFE4E1" opacity="0.7"/><circle cx="120" cy="55" r="13" fill="url(%23peach1)" opacity="0.9"/><circle cx="115" cy="60" r="10" fill="%23FFE4E1" opacity="0.7"/><circle cx="170" cy="75" r="15" fill="url(%23peach1)" opacity="0.9"/><circle cx="168" cy="80" r="12" fill="%23FFE4E1" opacity="0.7"/><circle cx="220" cy="45" r="13" fill="url(%23peach1)" opacity="0.9"/><circle cx="215" cy="50" r="10" fill="%23FFE4E1" opacity="0.7"/></svg>') no-repeat;
+            background-size: contain;
+        }
+
+        .peach-branch.top-right {
+            top: 0;
+            right: 0;
+            width: 350px;
+            height: 200px;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 200"><defs><radialGradient id="peach2"><stop offset="0%25" stop-color="%23FFB6C1"/><stop offset="100%25" stop-color="%23FF69B4"/></radialGradient></defs><path d="M350,50 Q270,30 200,60 Q150,80 100,50" stroke="%238B4513" stroke-width="8" fill="none" stroke-linecap="round"/><circle cx="320" cy="45" r="12" fill="url(%23peach2)" opacity="0.9"/><circle cx="325" cy="50" r="10" fill="%23FFE4E1" opacity="0.7"/><circle cx="280" cy="35" r="14" fill="url(%23peach2)" opacity="0.9"/><circle cx="282" cy="40" r="11" fill="%23FFE4E1" opacity="0.7"/><circle cx="230" cy="55" r="13" fill="url(%23peach2)" opacity="0.9"/><circle cx="235" cy="60" r="10" fill="%23FFE4E1" opacity="0.7"/><circle cx="180" cy="75" r="15" fill="url(%23peach2)" opacity="0.9"/><circle cx="182" cy="80" r="12" fill="%23FFE4E1" opacity="0.7"/><circle cx="130" cy="45" r="13" fill="url(%23peach2)" opacity="0.9"/><circle cx="135" cy="50" r="10" fill="%23FFE4E1" opacity="0.7"/></svg>') no-repeat;
+            background-size: contain;
+        }
+
+        .lantern {
+            position: absolute;
+            width: 60px;
+            height: 80px;
+            animation: swing 3s ease-in-out infinite;
+            transform-origin: top center;
+        }
+
+        .lantern.left {
+            top: 40px;
+            left: 80px;
+            animation-delay: 0s;
+        }
+
+        .lantern.right {
+            top: 40px;
+            right: 80px;
+            animation-delay: 1s;
+        }
+
+        @keyframes swing {
+            0%, 100% { transform: rotate(-3deg); }
+            50% { transform: rotate(3deg); }
+        }
+
+        .lantern-svg {
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 100"><defs><linearGradient id="lanternGrad" x1="0%25" y1="0%25" x2="0%25" y2="100%25"><stop offset="0%25" stop-color="%23DC143C"/><stop offset="50%25" stop-color="%23B22222"/><stop offset="100%25" stop-color="%23DC143C"/></linearGradient></defs><rect x="5" y="8" width="50" height="4" fill="%23D4AF37" rx="2"/><ellipse cx="30" cy="40" rx="25" ry="30" fill="url(%23lanternGrad)"/><path d="M10,25 Q30,28 50,25" stroke="%23D4AF37" stroke-width="1.5" fill="none"/><path d="M10,40 Q30,43 50,40" stroke="%23D4AF37" stroke-width="1.5" fill="none"/><path d="M10,55 Q30,58 50,55" stroke="%23D4AF37" stroke-width="1.5" fill="none"/><rect x="25" y="70" width="10" height="25" fill="%23D4AF37"/><circle cx="30" cy="97" r="3" fill="%23FFD700"/></svg>') no-repeat center;
+            background-size: contain;
+        }
+
+        .container {
+            position: relative;
+            z-index: 10;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px 30px;
+            animation: fadeInDown 1s ease;
+        }
+
+        h1 {
+            font-family: 'Cinzel Decorative', cursive;
+            font-size: 3rem;
+            color: var(--red-primary);
+            text-shadow: 
+                2px 2px 0px var(--gold),
+                4px 4px 10px rgba(212, 175, 55, 0.5);
+            margin-bottom: 10px;
+            font-weight: 900;
+            letter-spacing: 3px;
+        }
+
+        .subtitle {
+            color: var(--red-primary);
+            font-size: 1.3rem;
+            font-weight: 600;
+            font-style: italic;
+        }
+
+        .page {
+            display: none;
+            animation: fadeIn 0.6s ease;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        .input-section {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border-radius: 25px;
+            padding: 25px 30px;
+            margin-bottom: 20px;
+            box-shadow: 
+                0 8px 32px rgba(139, 0, 0, 0.15),
+                inset 0 0 0 2px var(--gold);
+            border: 3px solid var(--gold);
+        }
+
+        .input-label {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--red-primary);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .slider-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 10px;
+        }
+
+        .slider {
+            flex: 1;
+            height: 12px;
+            -webkit-appearance: none;
+            appearance: none;
+            background: linear-gradient(to right, var(--gold) 0%, #FFD700 100%);
+            outline: none;
+            border-radius: 10px;
+            border: 2px solid var(--red-primary);
+        }
+
+        .slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 28px;
+            height: 28px;
+            background: var(--red-primary);
+            cursor: pointer;
+            border-radius: 50%;
+            border: 3px solid var(--gold);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .slider::-moz-range-thumb {
+            width: 28px;
+            height: 28px;
+            background: var(--red-primary);
+            cursor: pointer;
+            border-radius: 50%;
+            border: 3px solid var(--gold);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .value-display {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--red-primary);
+            min-width: 100px;
+            text-align: center;
+            background: var(--cream);
+            padding: 8px 15px;
+            border-radius: 12px;
+            border: 2px solid var(--gold);
+        }
+
+        .range-labels {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.9rem;
+            color: #666;
+            padding: 0 5px;
+        }
+
+        .generate-btn {
+            width: 100%;
+            background: linear-gradient(135deg, var(--red-primary) 0%, #DC143C 100%);
+            color: white;
+            border: 3px solid var(--gold);
+            border-radius: 20px;
+            padding: 20px;
+            font-size: 1.6rem;
+            font-weight: 700;
+            font-family: 'Cinzel Decorative', cursive;
+            cursor: pointer;
+            box-shadow: 0 8px 25px rgba(139, 0, 0, 0.4);
+            transition: all 0.3s ease;
+            letter-spacing: 1px;
+        }
+
+        .generate-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(139, 0, 0, 0.5);
+        }
+
+        .generate-btn:active {
+            transform: translateY(0);
+        }
+
+        .envelopes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 25px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .envelope {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 0.55;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            animation: envelopeAppear 0.6s ease backwards;
+        }
+
+        .envelope:hover {
+            transform: translateY(-10px) scale(1.05);
+        }
+
+        @keyframes envelopeAppear {
+            from {
+                opacity: 0;
+                transform: scale(0.5) rotate(20deg);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1) rotate(0deg);
+            }
+        }
+
+        .envelope.opened {
+            animation: envelopeOpen 0.8s ease forwards;
+        }
+
+        @keyframes envelopeOpen {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2) rotateY(180deg); opacity: 0.5; }
+            100% { transform: scale(0); opacity: 0; }
+        }
+
+ .envelope-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    border: 5px solid #D4AF37;
+    background: url("images/envelope2026.png") center/cover no-repeat;
+    box-shadow:
+        0 20px 50px rgba(0,0,0,0.4),
+        0 0 25px rgba(255,215,0,0.4);
+    transition: transform 0.4s ease;
+}
+
+
+/* Hover sang hơn */
+.envelope:hover .envelope-inner {
+    transform: scale(1.05);
+}
+
+/* số phong bì */
+.envelope-number {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #FFD700;
+    background: rgba(0,0,0,0.4);
+    padding: 5px 10px;
+    border-radius: 8px;
+}
+
+
+        /* Header text on envelope */
+        
+
+        .envelope-header.text-gold {
+            color: #FFD700;
+        }
+
+        .envelope-header.text-cream {
+            color: #F5DEB3;
+        }
+
+     
+       
+        .envelope-number {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            font-size: 1rem;
+            font-weight: 700;
+            background: rgba(0, 0, 0, 0.3);
+            padding: 5px 10px;
+            border-radius: 8px;
+        }
+
+/* viền vàng bên trong */
+
+/* 2026 */
+
+
+
+
+
+/* Số phong bì */
+.envelope-number {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #FFD700;
+    background: rgba(0,0,0,0.4);
+    padding: 6px 12px;
+    border-radius: 10px;
+}
+
+        .reset-btn {
+            width: 100%;
+            background: linear-gradient(135deg, var(--gold) 0%, #FFD700 100%);
+            color: var(--red-primary);
+            border: 3px solid var(--red-primary);
+            border-radius: 20px;
+            padding: 18px;
+            font-size: 1.5rem;
+            font-weight: 700;
+            font-family: 'Cinzel Decorative', cursive;
+            cursor: pointer;
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.4);
+            transition: all 0.3s ease;
+            letter-spacing: 1px;
+        }
+
+        .reset-btn:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 12px 35px rgba(212, 175, 55, 0.5);
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal.active {
+            display: flex;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .modal-content {
+            background: linear-gradient(135deg, #8B0000 0%, #A01010 100%);
+            border: 5px solid var(--gold);
+            border-radius: 30px;
+            padding: 50px 40px;
+            max-width: 90%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            animation: zoomIn 0.5s ease;
+            text-align: center;
+        }
+
+        .modal-title {
+            font-family: 'Cinzel Decorative', cursive;
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-bottom: 30px;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+        }
+
+        .result-amount {
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: #FFD700;
+            text-shadow: 
+                3px 3px 6px rgba(0, 0, 0, 0.5),
+                0 0 20px rgba(255, 215, 0, 0.5);
+            margin: 20px 0;
+        }
+
+        .result-message {
+            font-size: 1.8rem;
+            color: white;
+            font-weight: 600;
+            margin: 15px 0;
+        }
+
+        .close-modal-btn {
+            background: var(--gold);
+            color: var(--red-primary);
+            border: 3px solid white;
+            border-radius: 15px;
+            padding: 15px 40px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 30px;
+            transition: all 0.3s ease;
+            font-family: 'Cinzel Decorative', cursive;
+        }
+
+        .close-modal-btn:hover {
+            background: #FFD700;
+            transform: scale(1.05);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes zoomIn {
+            from {
+                opacity: 0;
+                transform: scale(0.7);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .confetti {
+            position: fixed;
+            width: 10px;
+            height: 10px;
+            animation: confettiFall 3s linear forwards;
+            z-index: 999;
+        }
+
+        @keyframes confettiFall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            .subtitle {
+                font-size: 1.1rem;
+            }
+
+            .envelopes-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+            }
+
+            .modal-title {
+                font-size: 2rem;
+            }
+
+            .result-amount {
+                font-size: 2.5rem;
+            }
+
+           
+        }
+    </style>
+</head>
+<body>
+    <div class="background-layer">
+        <div class="peach-branch top-left"></div>
+        <div class="peach-branch top-right"></div>
+        <div class="lantern left">
+            <div class="lantern-svg"></div>
+        </div>
+        <div class="lantern right">
+            <div class="lantern-svg"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>🧧 Lì Xì Tết 🧧</h1>
+            <p class="subtitle">Vạn Sự Như Ý - An Khang Thịnh Vượng</p>
+        </header>
+
+        <div class="page input-page active">
+            <div class="input-section">
+                <div class="input-label">💰 Tổng Số Tiền Lì Xì</div>
+                <div class="slider-container">
+                    <input type="range" class="slider" id="moneySlider" min="0" max="12" value="4" step="1">
+                    <div class="value-display" id="moneyDisplay">200K</div>
+                </div>
+                <div class="range-labels">
+                    <span>20K</span>
+                    <span>5M</span>
+                </div>
+            </div>
+
+            <div class="input-section">
+                <div class="input-label">👥 Số Người Nhận</div>
+                <div class="slider-container">
+                    <input type="range" class="slider" id="peopleSlider" min="1" max="20" value="5" step="1">
+                    <div class="value-display" id="peopleDisplay">5</div>
+                </div>
+                <div class="range-labels">
+                    <span>1</span>
+                    <span>20</span>
+                </div>
+            </div>
+
+            <button class="generate-btn" id="generateBtn">
+                Tạo Phong Bì Lì Xì
+            </button>
+        </div>
+
+        <div class="page envelopes-page">
+            <div class="envelopes-grid" id="envelopesGrid"></div>
+            <button class="reset-btn" id="resetBtn">🔄 Chia Lại Lì Xì</button>
+        </div>
+    </div>
+
+    <div class="modal" id="resultModal">
+        <div class="modal-content">
+            <div class="modal-title">🎊 Chúc Mừng 🎊</div>
+            <div class="result-amount" id="resultAmount">500.000 VNĐ</div>
+            <div class="result-message" id="resultMessage">Vạn Sự Như Ý!</div>
+            <button class="close-modal-btn" id="closeModalBtn">Đóng</button>
+        </div>
+    </div>
+
+    <script>
+        let selectedAmount = 200000;
+        let numberOfPeople = 5;
+        let envelopesData = [];
+
+        const moneyValues = [
+            20000, 50000, 100000, 150000, 200000, 300000, 500000,
+            700000, 1000000, 1500000, 2000000, 3000000, 5000000
+        ];
+
+        const colorThemes = [
+            { bg: 'color-red', text: 'text-gold', num: 'number-gold' },
+            { bg: 'color-purple', text: 'text-gold', num: 'number-gold' },
+            { bg: 'color-maroon', text: 'text-cream', num: 'number-cream' },
+            { bg: 'color-crimson', text: 'text-gold', num: 'number-gold' },
+            { bg: 'color-burgundy', text: 'text-cream', num: 'number-cream' }
+        ];
+
+        const patterns = ['pattern-flowers', 'pattern-geometric'];
+
+        const moneySlider = document.getElementById('moneySlider');
+        const moneyDisplay = document.getElementById('moneyDisplay');
+
+        function formatMoney(amount) {
+            if (amount >= 1000000) {
+                return (amount / 1000000).toFixed(amount % 1000000 === 0 ? 0 : 1) + 'M';
+            } else if (amount >= 1000) {
+                return (amount / 1000) + 'K';
+            }
+            return amount;
+        }
+
+        moneySlider.addEventListener('input', (e) => {
+            selectedAmount = moneyValues[parseInt(e.target.value)];
+            moneyDisplay.textContent = formatMoney(selectedAmount);
+        });
+
+        const peopleSlider = document.getElementById('peopleSlider');
+        const peopleDisplay = document.getElementById('peopleDisplay');
+
+        peopleSlider.addEventListener('input', (e) => {
+            numberOfPeople = parseInt(e.target.value);
+            peopleDisplay.textContent = numberOfPeople;
+        });
+
+        document.getElementById('generateBtn').addEventListener('click', () => {
+            createConfetti();
+            generateEnvelopes();
+            
+            document.querySelector('.input-page').classList.remove('active');
+            document.querySelector('.envelopes-page').classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        document.getElementById('resetBtn').addEventListener('click', () => {
+            document.querySelector('.envelopes-page').classList.remove('active');
+            document.querySelector('.input-page').classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        function generateEnvelopes() {
+            const grid = document.getElementById('envelopesGrid');
+            grid.innerHTML = '';
+            
+            envelopesData = distributeMoneyWithVariation(selectedAmount, numberOfPeople);
+            
+            envelopesData.forEach((amount, index) => {
+                const envelope = document.createElement('div');
+                envelope.className = 'envelope';
+                envelope.style.animationDelay = `${index * 0.1}s`;
+                
+                const theme = colorThemes[index % colorThemes.length];
+                const pattern = patterns[index % patterns.length];
+                
+             envelope.innerHTML = `
+    <div class="envelope-inner">
+        <div class="envelope-number">#${index + 1}</div>
+    </div>
+`;
+
+
+                
+                envelope.addEventListener('click', () => openEnvelope(envelope, amount, index));
+                grid.appendChild(envelope);
+            });
+        }
+
+        function distributeMoneyWithVariation(total, count) {
+            if (count === 1) return [total];
+            
+            const minPercent = 5;
+            let percentages = [];
+            let remainingPercent = 100;
+            
+            for (let i = 0; i < count - 1; i++) {
+                const neededForRest = minPercent * (count - i - 1);
+                const maxForThis = remainingPercent - neededForRest;
+                const randomPercent = minPercent + Math.random() * (maxForThis - minPercent);
+                
+                percentages.push(randomPercent);
+                remainingPercent -= randomPercent;
+            }
+            
+            percentages.push(remainingPercent);
+            
+            let amounts = percentages.map(p => {
+                const amount = Math.round((total * p / 100) / 10000) * 10000;
+                return Math.max(10000, amount);
+            });
+            
+            let sum = amounts.reduce((a, b) => a + b, 0);
+            let diff = total - sum;
+            
+            const maxIndex = amounts.indexOf(Math.max(...amounts));
+            amounts[maxIndex] += diff;
+            
+            for (let i = amounts.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [amounts[i], amounts[j]] = [amounts[j], amounts[i]];
+            }
+            
+            return amounts;
+        }
+
+        function openEnvelope(envelope, amount, index) {
+            if (envelope.classList.contains('opened')) return;
+            
+            envelope.classList.add('opened');
+            createBigConfetti();
+            
+            setTimeout(() => {
+                showResult(amount);
+            }, 400);
+        }
+
+        function showResult(amount) {
+            document.getElementById('resultAmount').textContent = 
+                amount.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".") + ' VNĐ';
+            document.getElementById('resultMessage').textContent = getMessageForAmount(amount);
+            document.getElementById('resultModal').classList.add('active');
+        }
+
+        function getMessageForAmount(amount) {
+            if (amount >= 1000000) return '🎊 Đại Cát Đại Lợi! 🎊';
+            if (amount >= 500000) return '🌟 Vạn Sự Như Ý! 🌟';
+            if (amount >= 200000) return '🍀 Phát Tài Phát Lộc! 🍀';
+            if (amount >= 100000) return '🎈 An Khang Thịnh Vượng! 🎈';
+            if (amount >= 50000) return '🎁 Tài Lộc Dồi Dào! 🎁';
+            return '🌸 Năm Mới Vui Vẻ! 🌸';
+        }
+
+        document.getElementById('closeModalBtn').addEventListener('click', () => {
+            document.getElementById('resultModal').classList.remove('active');
+        });
+
+        document.getElementById('resultModal').addEventListener('click', (e) => {
+            if (e.target.id === 'resultModal') {
+                document.getElementById('resultModal').classList.remove('active');
+            }
+        });
+
+        function createConfetti() {
+            const colors = ['#FFD700', '#FFC700', '#FF6B6B', '#FF8E53', '#FFE66D'];
+            for (let i = 0; i < 30; i++) {
+                setTimeout(() => {
+                    const confetti = document.createElement('div');
+                    confetti.className = 'confetti';
+                    confetti.style.left = Math.random() * 100 + '%';
+                    confetti.style.background = colors[Math.floor(Math.random() * colors.length)];
+                    document.body.appendChild(confetti);
+                    
+                    setTimeout(() => confetti.remove(), 3000);
+                }, i * 20);
+            }
+        }
+
+        function createBigConfetti() {
+            const colors = ['#FFD700', '#FFC700', '#FF6B6B', '#FF8E53', '#FFE66D'];
+            for (let i = 0; i < 50; i++) {
+                setTimeout(() => {
+                    const confetti = document.createElement('div');
+                    confetti.className = 'confetti';
+                    confetti.style.left = Math.random() * 100 + '%';
+                    confetti.style.background = colors[Math.floor(Math.random() * colors.length)];
+                    confetti.style.width = Math.random() * 10 + 8 + 'px';
+                    confetti.style.height = confetti.style.width;
+                    document.body.appendChild(confetti);
+                    
+                    setTimeout(() => confetti.remove(), 3000);
+                }, i * 15);
+            }
+        }
+    </script>
+</body>
+</html>
